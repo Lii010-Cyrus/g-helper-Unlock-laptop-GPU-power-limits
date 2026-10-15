@@ -1,0 +1,392 @@
+{
+  "method": "offline opaque pixel masks, lossless PNG, metadata stripped; no generative AI",
+  "files": [
+    {
+      "file": "furmark-03s.png",
+      "size": [
+        2560,
+        1440
+      ],
+      "sourceCrop": null,
+      "masks": [
+        [
+          0,
+          428,
+          360,
+          450
+        ],
+        [
+          0,
+          554,
+          360,
+          578
+        ],
+        [
+          0,
+          700,
+          400,
+          727
+        ],
+        [
+          0,
+          763,
+          400,
+          788
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "1339627fedcee8ad23d9e28e2f597bd8ab1f94e41c4baeddcf815fdfacf135c4"
+    },
+    {
+      "file": "furmark-09s.png",
+      "size": [
+        2560,
+        1440
+      ],
+      "sourceCrop": null,
+      "masks": [
+        [
+          0,
+          428,
+          360,
+          450
+        ],
+        [
+          0,
+          554,
+          360,
+          578
+        ],
+        [
+          0,
+          700,
+          400,
+          727
+        ],
+        [
+          0,
+          763,
+          400,
+          788
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "fb23f36c1b3f46b84a0e04df1e677b390c61bca053b21a067b9c307325c7f8f3"
+    },
+    {
+      "file": "furmark-15s.png",
+      "size": [
+        2560,
+        1440
+      ],
+      "sourceCrop": null,
+      "masks": [
+        [
+          0,
+          428,
+          360,
+          450
+        ],
+        [
+          0,
+          554,
+          360,
+          578
+        ],
+        [
+          0,
+          700,
+          400,
+          727
+        ],
+        [
+          0,
+          763,
+          400,
+          788
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "ca3d318915456646f643c506751966d81798bad13c396f03535b2e9427900eca"
+    },
+    {
+      "file": "pubg-00s.png",
+      "size": [
+        2560,
+        1440
+      ],
+      "sourceCrop": null,
+      "masks": [
+        [
+          1170,
+          302,
+          1480,
+          382
+        ],
+        [
+          2115,
+          95,
+          2500,
+          145
+        ],
+        [
+          1830,
+          1140,
+          2490,
+          1335
+        ],
+        [
+          1915,
+          1370,
+          1995,
+          1440
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "5ac9301c90f29db105046c11b92c24e81e10be175b594697fa3c88b556c0f8a1"
+    },
+    {
+      "file": "naraka-10s.png",
+      "size": [
+        2560,
+        1440
+      ],
+      "sourceCrop": null,
+      "masks": [
+        [
+          0,
+          0,
+          360,
+          110
+        ],
+        [
+          0,
+          1260,
+          620,
+          1440
+        ],
+        [
+          0,
+          800,
+          680,
+          1010
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "41b197a0d3922d2ea5cb946193762dae4a03bb67f0a160bd3763988e865460a5"
+    },
+    {
+      "file": "naraka-35s.png",
+      "size": [
+        2560,
+        1440
+      ],
+      "sourceCrop": null,
+      "masks": [
+        [
+          0,
+          0,
+          360,
+          110
+        ],
+        [
+          0,
+          1260,
+          620,
+          1440
+        ],
+        [
+          0,
+          800,
+          680,
+          1010
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "d1cc377148cccbfb6aae99ce1fb76b6881392581e02462bb8b66e3348e9b435a"
+    },
+    {
+      "file": "naraka-60s.png",
+      "size": [
+        2560,
+        1440
+      ],
+      "sourceCrop": null,
+      "masks": [
+        [
+          0,
+          0,
+          360,
+          110
+        ],
+        [
+          0,
+          1260,
+          620,
+          1440
+        ],
+        [
+          0,
+          800,
+          680,
+          1010
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "831dadbe88bb6c5cbeb6398c4157c9406e39982026958ea1c7a8e775d22b1799"
+    },
+    {
+      "file": "pubg-start-150ms.png",
+      "size": [
+        2560,
+        1440
+      ],
+      "sourceCrop": null,
+      "masks": [
+        [
+          1170,
+          302,
+          1480,
+          382
+        ],
+        [
+          2115,
+          95,
+          2500,
+          145
+        ],
+        [
+          1830,
+          1140,
+          2490,
+          1335
+        ],
+        [
+          1915,
+          1370,
+          1995,
+          1440
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "899de93571722bf7ca15ebf44cacbc19725aef4717f0fbc1d1d69ee51987d3b8"
+    },
+    {
+      "file": "pubg-start-300ms.png",
+      "size": [
+        2560,
+        1440
+      ],
+      "sourceCrop": null,
+      "masks": [
+        [
+          1170,
+          302,
+          1480,
+          382
+        ],
+        [
+          2115,
+          95,
+          2500,
+          145
+        ],
+        [
+          1830,
+          1140,
+          2490,
+          1335
+        ],
+        [
+          1915,
+          1370,
+          1995,
+          1440
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "2f53e85c803b15dfb0197deedf1632762de33a18c7c601cadcb5ad12f9388a61"
+    },
+    {
+      "file": "ghelper-after-power.png",
+      "size": [
+        676,
+        697
+      ],
+      "sourceCrop": [
+        1444,
+        677,
+        2120,
+        1374
+      ],
+      "masks": [
+        [
+          485,
+          35,
+          630,
+          68
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "0125aa8c14b0d063f54e593b7e4ea180b5a7b82756060ebeeb1f0a7a9d8a04be"
+    },
+    {
+      "file": "ghelper-main.png",
+      "size": [
+        403,
+        697
+      ],
+      "sourceCrop": [
+        2140,
+        677,
+        2543,
+        1374
+      ],
+      "masks": [
+        [
+          75,
+          35,
+          240,
+          70
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "1c2fd0bc086630aaeff4ab119aa388b03682f411be4cfcffe3513cc72a4aff67"
+    },
+    {
+      "file": "ghelper-before-power.png",
+      "size": [
+        676,
+        697
+      ],
+      "sourceCrop": [
+        1444,
+        677,
+        2120,
+        1374
+      ],
+      "masks": [
+        [
+          485,
+          35,
+          630,
+          68
+        ]
+      ],
+      "outsideMasksUnchanged": true,
+      "protectedMeasurementsUnchanged": true,
+      "sha256": "8da621ec2c3ff3a94affec54b256361d479e5f3ffd82874b8bd047127e2d59ea"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "Schema": "g-helper-public-power-v1",
+  "Version": "0.285.2-share-preview",
+  "CapturedUtc": "2026-10-15T06:38:04.220488Z",
+  "Gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "Driver": "616.92",
+  "NvidiaGpuCount": 1,
+  "Profile": {
+    "Model": "RTX 5070 Ti Laptop",
+    "Architecture": "Blackwell",
+    "Minimum": 140,
+    "Maximum": 180,
+    "FactoryKnown": true,
+    "StepWatts": 5
+  },
+  "Saved": {
+    "Enabled": false,
+    "TargetWatts": 180
+  },
+  "Power": {
+    "TargetWatts": 180,
+    "CurrentWatts": 179.05,
+    "CurrentIsCeiling": true,
+    "MaxWatts": 180,
+    "FactoryWatts": 140,
+    "DrawWatts": 28.4,
+    "GpuTemperature": 45,
+    "GpuUsage": 5
+  },
+  "State": {
+    "Verified": false,
+    "CurrentReady": true,
+    "MaxReady": true
+  },
+  "System": {
+    "SecurityKnown": true,
+    "TestSigning": false,
+    "IntegrityEnabled": true,
+    "SecureBoot": false,
+    "Hvci": false,
+    "AcConnected": true
+  },
+  "Privacy": "\u5DF2\u6392\u9664\u6A5F\u5668\uFF0F\u7CFB\u7D71\u8B58\u5225\u78BC\u3001PnP \u8DEF\u5F91\u3001\u958B\u6A5F\u8B58\u5225\u3001\u9A57\u8B49\u6307\u7D0B\u3001\u5E33\u865F\u3001\u8DEF\u5F91\u53CA\u539F\u59CB\u8A3A\u65B7\u3002"
+}
