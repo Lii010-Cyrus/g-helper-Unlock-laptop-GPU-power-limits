@@ -88,7 +88,7 @@ dotnet run --project tests/Share.Tests.csproj -c Release -- ./test-report.json
 ## 來源與致謝
 
 - [seerge/g-helper](https://github.com/seerge/g-helper)：本分支基於上游提交 `4ba1a0abf4dfd251b65c0cbda23497df78756bbb`，保留 GPL-3.0 授權與原作者著作權；不是官方發行版。
-- [LevinAi-arch 的 NVIDIA 筆電功耗研究](https://github.com/LevinAi-arch/rtx-5070ti-laptop-160w-power-limit)：提供相關研究與舊版 NvpwrControl 脈絡。
+
 
 ## 隱私與發布
 
