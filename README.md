@@ -88,7 +88,7 @@ dotnet run --project tests/Share.Tests.csproj -c Release -- ./test-report.json
 ## 來源與致謝
 
 - [seerge/g-helper](https://github.com/seerge/g-helper)：本分支基於上游提交 `4ba1a0abf4dfd251b65c0cbda23497df78756bbb`，保留 GPL-3.0 授權與原作者著作權；不是官方發行版。
-- [LevinAi-arch 的 NVIDIA 筆電功耗研究](https://github.com/LevinAi-arch/rtx-5070ti-laptop-160w-power-limit)：提供相關研究與舊版 NvpwrControl 脈絡。公開頁面目前列出 v1.8
+- [LevinAi-arch 的 NVIDIA 筆電功耗研究](https://github.com/LevinAi-arch/rtx-5070ti-laptop-160w-power-limit)：提供相關研究與舊版 NvpwrControl 脈絡。
 - 詳細套件、技術來源及授權狀態列於 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
 
 ## 隱私與發布
@@ -101,4 +101,4 @@ dotnet run --project tests/Share.Tests.csproj -c Release -- ./test-report.json
 - [G-Helper 0.285.2 程式套件](GHelper-0.285.2-runtime-private-preview.zip)
 - [完整對應原始碼與建置腳本](GHelper-0.285.2-source-private-preview.zip)
 
-此儲存庫先提供私人預覽；程式與原始碼分開封裝，實測圖直接顯示於頁面。取得後端再散布許可及擁有者確認之前，不作正式公開發布。
+程式與原始碼分開封裝，實測圖直接顯示於頁面。
