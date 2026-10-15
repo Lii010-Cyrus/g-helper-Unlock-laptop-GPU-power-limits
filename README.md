@@ -2,12 +2,23 @@
 
 將 NVIDIA 筆電 GPU 的功耗控制整合到 G-Helper。能讓筆電的功耗突破原廠設定。譬如說測試用的筆電為RTX5070ti l，原廠設定功耗為140瓦，在這個整合版本當中可以實現180瓦的效能釋放。「風扇與功耗 → 超功耗」，保留原有風扇、效能模式、時脈及硬體監測功能，並補上正體中文狀態、操作說明和去識別化診斷匯出。並且無需重新啟動電腦，無需開啟測試模式。已測試過數款網路遊戲可以正常打開和遊玩（PUBG、永劫無間、R星線上模式）但仍然有小微可能有與網路遊戲反作弊衝突的風險。
 
-**目前版本：0.285.2 
+**目前版本：0.285.2**
 
+## 下載
 
-![G-Helper 超功耗頁面：使用者實機錄影裁切](ghelper-after-power.png)
+- [G-Helper 0.285.2 完整包（Windows x64，含執行元件與功耗後端）](https://github.com/Lii010-Cyrus/-g-helper-gpu-power/releases/download/v0.285.2/GHelper-0.285.2-win-x64.zip)
+- [功耗後端](https://github.com/Lii010-Cyrus/-g-helper-gpu-power/releases/download/v0.285.2/GHelper-PowerBackend-0.285.2.zip)
+- [完整對應原始碼與建置腳本](https://github.com/Lii010-Cyrus/-g-helper-gpu-power/releases/download/v0.285.2/GHelper-0.285.2-source.zip)
 
-圖片為已部署 0.285.1 個人版的真實錄影裁切，用於說明操作入口；本次 0.285.2 分享版新增的差異與全部實測圖，見 [操作教學與圖庫](VALIDATION.md)。
+程式與原始碼分開封裝，實測圖直接顯示於頁面。
+
+請見 [驗證紀錄與實測圖庫](#實測畫面與可追溯結果)。
+
+![](images/ghelper-main.webp)
+
+![](images/ghelper-before-power.webp)
+
+![](images/ghelper-after-power.webp)
 
 ## 功能
 
@@ -47,7 +58,7 @@ G-Helper 的 ASUS 專用風扇、鍵盤、電池等功能仍取決於上游支�
 ## 安裝與使用
 
 1. 備份原有 G-Helper 程式及設定，結束其他 GPU 功耗工具。不要同時執行兩份會寫入的 G-Helper。
-2. Windows x64 需有 .NET 10 Desktop Runtime；功耗後端使用 .NET Framework 4.8。此預覽不附帶或安裝新的核心驅動。
+2. Windows x64；完整包已內含 .NET 10 Desktop Runtime，功耗後端使用 Windows 的 .NET Framework 4.8。本程式不附帶或安裝新的核心驅動。
 3. 將程式與 `GHelper.Power/PowerBackend.exe` 放在同一套件的既定目錄，以系統管理員權限啟動。
 4. 開啟「風扇與功耗 → 超功耗」，先按「重新偵測」，核對型號、電源與系統狀態。
 5. 若 OEM 尚未解析，使用「匯入本機 ROM」選擇**由本機 GPU 匯出**的 ROM；此功能只解析、不刷寫。分享包不附帶個人 ROM 或 NVFlash。若另行配置相容的 ROM 匯出工具，「準備／載入 MAX」亦會嘗試本機解析。
@@ -63,9 +74,23 @@ G-Helper 的 ASUS 專用風扇、鍵盤、電池等功能仍取決於上游支�
 
 實機影片抽樣：**PUBG 大廳顯示 155.2W／208 FPS**；《永劫無間》10 秒畫面顯示 **154.6W**。這些是原始監測顯示值。
 
-![PUBG 大廳實機：155.2W 與 208 FPS](pubg-start-150ms.png)
+![](images/pubg-00s.webp)
 
-請見 [驗證紀錄與實測圖庫](VALIDATION.md)。
+![](images/pubg-start-150ms.webp)
+
+![](images/pubg-start-300ms.webp)
+
+![](images/naraka-10s.webp)
+
+![](images/naraka-35s.webp)
+
+![](images/naraka-60s.webp)
+
+![](images/furmark-03s.webp)
+
+![](images/furmark-09s.webp)
+
+![](images/furmark-15s.webp)
 
 ## 網路遊戲與系統狀態
 
@@ -75,29 +100,10 @@ G-Helper 的 ASUS 專用風扇、鍵盤、電池等功能仍取決於上游支�
 
 提高功耗可能增加溫度、電流、變壓器負載、噪音和不穩定風險；溫度讀值正常也不能驗證供電元件或長期可靠性。實際耗電會隨場景與 CPU/GPU 功耗分配變化，目標 180W 不代表每一秒都消耗 180W。
 
-## 建置及驗證
-
-```powershell
-dotnet restore app/GHelper.csproj -r win-x64
-powershell -NoProfile -File tools/build.ps1 -DotnetPath dotnet
-dotnet run --project tests/Share.Tests.csproj -c Release -- ./test-report.json
-```
-
-隔離測試使用假硬體資料與真實 WinForms 控件，驗證分流、範圍、保存及錯誤處理；不能取代不同型號的硬體實測。完整紀錄與尚未完成事項見圖庫文件。
-
 ## 來源與致謝
 
 - [seerge/g-helper](https://github.com/seerge/g-helper)：本分支基於上游提交 `4ba1a0abf4dfd251b65c0cbda23497df78756bbb`，保留 GPL-3.0 授權與原作者著作權；不是官方發行版。
 
-
 ## 隱私與發布
 
 原始錄影、未遮罩畫面、本機 ROM、登錄備份、PCF/VBIOS 快取、設定、原始日誌和硬體身分不進入分享包。
-
-
-## 私人預覽下載
-
-- [G-Helper 0.285.2 程式套件](GHelper-0.285.2-runtime-private-preview.zip)
-- [完整對應原始碼與建置腳本](GHelper-0.285.2-source-private-preview.zip)
-
-程式與原始碼分開封裝，實測圖直接顯示於頁面。
