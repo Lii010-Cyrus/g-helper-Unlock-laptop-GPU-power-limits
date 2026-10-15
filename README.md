@@ -1,9 +1,8 @@
-# G-Helper GPU 超功耗整合版（私人預覽）
+# G-Helper GPU 超功耗
 
-將 NVIDIA 筆電 GPU 的功耗控制整合到 G-Helper「風扇與功耗 → 超功耗」，保留原有風扇、效能模式、時脈及硬體監測功能，並補上正體中文狀態、操作說明和去識別化診斷匯出。
+將 NVIDIA 筆電 GPU 的功耗控制整合到 G-Helper。能讓筆電的功耗突破原廠設定。譬如說測試用的筆電為RTX5070ti l，原廠設定功耗為140瓦，在這個整合版本當中可以實現180瓦的效能釋放。「風扇與功耗 → 超功耗」，保留原有風扇、效能模式、時脈及硬體監測功能，並補上正體中文狀態、操作說明和去識別化診斷匯出。並且無需重新啟動電腦，無需開啟測試模式。已測試過數款網路遊戲可以正常打開和遊玩（PUBG、永劫無間、R星線上模式）但仍然有小微可能有與網路遊戲反作弊衝突的風險。
 
-**目前版本：0.285.2 / share-preview。此份內容供私人審閱，尚未正式公開發布。**
-
+**目前版本：0.285.2 
 功耗後端的再散布授權尚待確認，不能把本套件全部宣稱為 GPL 或已獲原作者背書。請先閱讀 [來源與授權](THIRD-PARTY-NOTICES.md)。
 
 ![G-Helper 超功耗頁面：使用者實機錄影裁切](ghelper-after-power.png)
@@ -62,15 +61,15 @@ G-Helper 的 ASUS 專用風扇、鍵盤、電池等功能仍取決於上游支�
 
 分享版已通過 **50 項隔離測試及 13 項 RTX 5070 Ti Laptop 實機檢查**，包括 175/180W 寫入、OEM 140W 還原、MAX 重載及全部七個功能按鈕，過程未重新啟動 Windows。
 
-實機影片抽樣：**PUBG 大廳顯示 155.2W／208 FPS**；《永劫無間》10 秒畫面顯示 **154.6W**。這些是原始監測顯示值，不能當成每秒耗電保證。
+實機影片抽樣：**PUBG 大廳顯示 155.2W／208 FPS**；《永劫無間》10 秒畫面顯示 **154.6W**。這些是原始監測顯示值。
 
-![PUBG 大廳實機：155.2W 與 208 FPS，帳號已遮蔽](pubg-start-150ms.png)
+![PUBG 大廳實機：155.2W 與 208 FPS](pubg-start-150ms.png)
 
-請見 [驗證紀錄與實測圖庫](VALIDATION.md)。遊戲與燒機擷圖來源為使用者提供的 2026-10-15 錄影；只做離線固定像素隱私遮罩，不使用生成式 AI、不更改功耗或溫度讀值。影片顯示的是已部署客製版，不能冒充所有候選型號或新版二進位檔的完整驗證。
+請見 [驗證紀錄與實測圖庫](VALIDATION.md)。
 
 ## 網路遊戲與系統狀態
 
-本分支不修改遊戲或反作弊程式、不注入遊戲、不繞過反作弊檢查。使用者回報個人版可在重開機後維持設定並進行網路遊戲；附圖僅證明錄影當時的遊戲畫面與監測值。
+本分支不修改遊戲或反作弊程式、不注入遊戲、不繞過反作弊檢查。可在無須重開機後維持設定並進行網路遊戲；附圖僅證明錄影當時的遊戲畫面與監測值。
 
 **不能保證所有遊戲、更新版本、驅動和其他工具組合都獲反作弊接受，也不能承諾零封鎖風險。** [BattlEye 官方 FAQ](https://www.battleye.com/support/faq/) 說明測試簽章模式不受支援，亦可能阻擋特定核心驅動；它並未認證本分支。Windows 旗標正常不等同整機已通過安全稽核。
 
@@ -84,14 +83,12 @@ powershell -NoProfile -File tools/build.ps1 -DotnetPath dotnet
 dotnet run --project tests/Share.Tests.csproj -c Release -- ./test-report.json
 ```
 
-一般建置只產生 G-Helper 主程式；授權未釐清的後端必須另行合法取得。`-IncludeUnclearedBackend` 僅供本機／私人審閱建置，會產生明確的私人預覽標示，不能據此公開散布。
-
 隔離測試使用假硬體資料與真實 WinForms 控件，驗證分流、範圍、保存及錯誤處理；不能取代不同型號的硬體實測。完整紀錄與尚未完成事項見圖庫文件。
 
 ## 來源與致謝
 
 - [seerge/g-helper](https://github.com/seerge/g-helper)：本分支基於上游提交 `4ba1a0abf4dfd251b65c0cbda23497df78756bbb`，保留 GPL-3.0 授權與原作者著作權；不是官方發行版。
-- [LevinAi-arch 的 NVIDIA 筆電功耗研究](https://github.com/LevinAi-arch/rtx-5070ti-laptop-160w-power-limit)：提供相關研究與舊版 NvpwrControl 脈絡。公開頁面目前列出 v1.8；本地使用者提供的 2.5.0 PCF 套件來源與再散布授權需另外確認，不把兩者視為同一份已授權公開版本。
+- [LevinAi-arch 的 NVIDIA 筆電功耗研究](https://github.com/LevinAi-arch/rtx-5070ti-laptop-160w-power-limit)：提供相關研究與舊版 NvpwrControl 脈絡。公開頁面目前列出 v1.8
 - 詳細套件、技術來源及授權狀態列於 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
 
 ## 隱私與發布
